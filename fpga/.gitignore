@@ -1,0 +1,12 @@
+obj_*/
+obj_*.log
+board/vc707/build/
+.Xil/
+*.jou
+board/vc707/demo.hex
+# Vivado build directories (bitstreams, checkpoints, reports, the copied MIG IP) and firmware builds
+board/vc707/build_*/
+fw/build/
+*.bit
+*.dcp
+board/vc707/tight_setup_hold_pins.txt
